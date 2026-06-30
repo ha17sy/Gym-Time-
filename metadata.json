@@ -1,0 +1,6 @@
+{
+  "name": "ضخامة",
+  "description": "دليلك الرياضي والغذائي الذكي للتضخيم وبناء الكتلة العضلية النظيفة مع مدربك الشخصي الذكي كوتش كريم ومجتمع تفاعلي متكامل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
